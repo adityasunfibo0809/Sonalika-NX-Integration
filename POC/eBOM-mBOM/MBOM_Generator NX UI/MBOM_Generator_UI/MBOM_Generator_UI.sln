@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MBOM_Generator_UI", "MBOM_Generator_UI\MBOM_Generator_UI.csproj", "{D3EBAAE4-B631-4550-9002-F92CA6363363}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3EBAAE4-B631-4550-9002-F92CA6363363}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3EBAAE4-B631-4550-9002-F92CA6363363}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3EBAAE4-B631-4550-9002-F92CA6363363}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3EBAAE4-B631-4550-9002-F92CA6363363}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8941EA8B-5D6C-41A8-93E9-7CCDEDD8115E}
+	EndGlobalSection
+EndGlobal

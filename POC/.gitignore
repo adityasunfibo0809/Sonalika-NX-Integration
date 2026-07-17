@@ -1,0 +1,48 @@
+# Visual Studio / .NET
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.vsix
+*.nupkg
+[Pp]ackages/
+[Tt]emp/
+
+# NX and log files
+*.syslog
+*.log
+*.prt
+*.zip
+*.avi
+*.dll
+*.exe
+*.json
+*.txt
+
+# Exclude DLLs, except those needed as references (if any).
+# For now, we will ignore all DLLs since they shouldn't be in source control.
+# If some DLLs are required (like NXOpen DLLs), they are usually referenced from the NX install directory.
+
+# Allow specific source files
+!*.cs
+!*.csproj
+!*.sln
+!*.dlx
+
+# Temporary files
+excel_dump.txt
+dump.cs
+test_zip.cs
+*.pptx
+
+*.stp
+*.jt
+*.xlsx
+~$*.xlsx
+*.png
+*.stl

@@ -1,0 +1,20 @@
+# Large files > 100MB (GitHub limit)
+*.7z
+*.zip
+*.rar
+*.tar.gz
+*.step
+*.stp
+*.mp4
+generate_work_instructions_ai.exe
+torch_cpu.dll
+*_cpu.dll
+
+# Build outputs & temporary files
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
